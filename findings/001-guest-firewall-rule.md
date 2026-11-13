@@ -1,8 +1,8 @@
 # Finding 001: Guest VLAN Firewall Rule Had the Wrong Source
 
 **Date found:** Nov 4, 2026
-**Severity:** Medium
-**Status:** ✅ Fixed and verified
+&emsp;&emsp;&emsp;**Severity:** Medium
+&emsp;&emsp;&emsp;**Status:** Fixed and verified
 
 ## Summary
 The firewall rule meant to block the Guest VLAN from reaching internal networks
