@@ -9,20 +9,20 @@ explainer for each. Findings and write-ups cite these by ID (for example
 ### Scoring & Vulnerability Data
 | ID | Reference | What it is | Used for in this lab | Who uses it |
 |---|---|---|---|---|
-| [R-01](#r-01-cvss) | CVSS v3.1 (FIRST) | Scoring system for vulnerability severity | Rating every finding | Security teams, vendors, NVD, PCI |
-| [R-02](#r-02-itu-t-x1521) | ITU-T X.1521 | International standard version of CVSS | Backing CVSS as a standard | International standards bodies |
-| [R-03](#r-03-nist-nvd) | NIST NVD | U.S. government database of known vulnerabilities | Looking up CVEs and their scores | Everyone in vulnerability management |
+| [R&#8209;01](#r-01-cvss) | CVSS v3.1 (FIRST) | Scoring system for vulnerability severity | Rating every finding | Security teams, vendors, NVD, PCI |
+| [R&#8209;02](#r-02-itu-t-x1521) | ITU-T X.1521 | International standard version of CVSS | Backing CVSS as a standard | International standards bodies |
+| [R&#8209;03](#r-03-nist-nvd) | NIST NVD | U.S. government database of known vulnerabilities | Looking up CVEs and their scores | Everyone in vulnerability management |
 
 ### Security Control Frameworks
 | ID | Reference | What it is | Used for in this lab | Who uses it |
 |---|---|---|---|---|
-| [R-04](#r-04-nist-sp-800-53) | NIST SP 800-53 Rev. 5 | Catalog of security controls | Mapping findings to controls | U.S. federal agencies, contractors, many companies |
+| [R&#8209;04](#r-04-nist-sp-800-53) | NIST SP 800-53 Rev. 5 | Catalog of security controls | Mapping findings to controls | U.S. federal agencies, contractors, many companies |
 | [R-05](#r-05-cis-controls-v8) | CIS Controls v8 | Prioritized list of security safeguards | Mapping findings to practical defenses | Small and mid-sized organizations |
 
 ### Supporting Sources
 | ID | Reference | What it is | Used for in this lab | Who uses it |
 |---|---|---|---|---|
-| [R-06](#r-06-sophos-on-cvss) | Sophos: CVSS deep dive | Industry analysis of CVSS | Why v3.1, and its limitations | Security practitioners |
+| [R&#8209;06](#r-06-sophos-on-cvss) | Sophos: CVSS deep dive | Industry analysis of CVSS | Why v3.1, and its limitations | Security practitioners |
 
 ---
 
