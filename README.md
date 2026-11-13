@@ -11,13 +11,33 @@ My time in intelligence taught me that it's not *if*, but *when*. You can only w
 - Findings and fixes from assessing my own network
 
 ## Physical Topology
+Internet traffic enters through a Spectrum modem to a Protectli appliance running
+OPNsense, which acts as both router and firewall. A managed Omada switch connects
+the access point and Proxmox host over trunk ports carrying multiple VLANs, plus
+the NAS and an unmanaged loft switch for my desktop.
+
 ![Physical Topology](diagrams/Physical-Topology.png)
 
 ## Logical Topology
+The network is split into seven VLANs by trust level, from Management and Trusted
+down to IoT and Guest. Every zone uses OPNsense as its gateway, so all traffic
+between zones is forced through the firewall. The SOC (VLAN 70) is separated from
+the CyberLab range (VLAN 60) so a compromise in the lab can't reach the logs.
+
 ![Logical Topology](diagrams/Logical-Topology.png)
 
 ## Inter-VLAN Access Matrix
+This matrix documents my firewall policy: which zones can start connections to
+which. The default is deny. Every zone can reach the internet, but only my admin
+PC can reach Management and the SIEM, and logs flow one way into the SOC. I
+verified these rules by testing from each zone and reviewing the firewall logs.
+
 ![Access Matrix](diagrams/VLAN-Traffic-Matrix.png)
 
 ## Cyber Lab Topology
+A zoomed-in view of the Proxmox host. DC01 runs Active Directory for the lab
+domain, with Windows clients joining it as simulated employees. Kali acts as the
+attacker, and logs from the lab are forwarded to Splunk so I can practice
+detecting the attacks I run. Dashed elements are planned and in progress.
+
 ![Cyber Lab Topology](diagrams/Cyber-Lab-Topology.png)
