@@ -11,13 +11,13 @@ My time in intelligence taught me that it's not *if*, but *when*. You can only w
 - Findings and fixes from assessing my own network
 
 ## Physical Topology
-![Physical topology](diagrams/physical-topology.png)
+![Physical Topology](diagrams/Physical-Topology.png)
 
 ## Logical Topology
-![Logical topology](diagrams/logical-topology.png)
+![Logical Topology](diagrams/Logical-Topology.png)
 
 ## Inter-VLAN Access Matrix
-![Access matrix](diagrams/access-matrix.png)
+![Access Matrix](diagrams/VLAN-Traffic-Matrix.png)
 
 ## Cyber Lab Topology
-![Cyber lab topology](diagrams/cyber-lab-topology.png)
+![Cyber Lab Topology](diagrams/Cyber-Lab-Topology.png)
