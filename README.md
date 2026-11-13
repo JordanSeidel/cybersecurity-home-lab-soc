@@ -1,5 +1,7 @@
 # Cybersecurity Home Lab (SOC)
 
+**Truth in advertising (TL;DR):** This is written in plain language as much as possible, because I'm documenting what I learn as I learn it. Some sections build on each other, so feel free to skip around. If you're new, I hope it helps you start your own lab. If you're experienced, I'd love your feedback, and I'm happy to talk shop.
+
 I am transitioning into cybersecurity after 9 years in military intelligence. My journey into building technical skills started with putting together my own computer. From there, I went down the rabbit hole: learning foundational technical skills, repeating them hands-on, securing my home network, and building a repeatable lab.
 
 My time in intelligence taught me that it's not *if*, but *when*. You can only win if you understand what you have, what you need to protect, who would try to impact it and how, how to counter them, and how to monitor it all in real time. This lab is where I put that mindset into practice.
