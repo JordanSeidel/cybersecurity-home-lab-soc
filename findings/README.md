@@ -13,16 +13,13 @@ Each finding's header includes its **number, name, date found, severity, and sta
 - **References:** standards and sources that back the finding
 
 ## How Findings Are Rated
-**Severity:** I wanted severity grounded in measurable criteria, not opinion. I use
-the Common Vulnerability Scoring System (CVSS) v3.1 base score. CVSS is an open
-framework maintained by FIRST (the Forum of Incident Response and Security Teams)[^1],
-published as an international standard by the ITU (Recommendation X.1521)[^2],
-and used by NIST's National Vulnerability Database to score publicly known
-vulnerabilities[^3]. I use v3.1 rather than the newer v4.0 because the NVD and
-most vendors still predominantly score with v3.1[^4]. It rates a weakness on how
-it can be reached, how hard it is to exploit, and what an attacker could do with
-it, so anyone can recalculate my score in the
-[official calculator](https://www.first.org/cvss/calculator/3.1) and check my work.
+**Severity:** I wanted severity grounded in measurable criteria, and industry standards. I use
+the Common Vulnerability Scoring System (CVSS) v3.1 & V4.0 base score. I knew CVSS because CVSS is an open
+framework maintained by FIRST and used by NIST's National Vulnerability Database to score publicly known
+vulnerabilities. I use BOTH v3.1 v4.0 because the transition is happening but not complete. It rates a weakness on how
+it can be reached, how hard it is to exploit, and what an attacker could do with it. 
+[calculator v3.1](https://www.first.org/cvss/calculator/3.1) 
+[calculator v4.0](https://www.first.org/cvss/calculator/4.0) 
 
 **Limitations:** CVSS rates *severity*, not *risk*. A high score doesn't always
 mean something is likely to be exploited, and analysts can score the same issue
