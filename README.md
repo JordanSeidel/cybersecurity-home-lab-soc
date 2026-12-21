@@ -11,8 +11,8 @@ My time in intelligence taught me that it's not *if*, but *when*. You can only w
 
 ## What's Here
 - Network design: physical and logical topology, VLAN segmentation, firewall policy
-- A SOC built around Splunk SIEM
-- A contained cyber range for attack-and-detect practice
+- A SOC built around Splunk SIEM (in progress)
+- A contained cyber range for attack-and-detect practice (in progress)
 - Findings and fixes from assessing my own network
 
 ## Physical Topology
@@ -26,7 +26,7 @@ the NAS and an unmanaged loft switch for my desktop.
 ## Logical Topology
 The network is split into seven VLANs by trust level, from Management and Trusted
 down to IoT and Guest. Every zone uses OPNsense as its gateway, so all traffic
-between zones is forced through the firewall. The SOC (VLAN 70) is separated from
+between zones is forced through the firewall. The SOC (VLAN 70, planned) will be separated from
 the CyberLab range (VLAN 60) so a compromise in the lab can't reach the logs.
 
 ![Logical Topology](diagrams/Logical-Topology.png)
@@ -41,9 +41,8 @@ verified these rules by testing from each zone and reviewing the firewall logs.
 
 ## Cyber Lab Topology
 A zoomed-in view of the Proxmox host. DC01 runs Active Directory for the lab
-domain, with Windows clients joining it as simulated employees. Kali acts as the
-attacker, and logs from the lab are forwarded to Splunk so I can practice
-detecting the attacks I run. Dashed elements are planned and in progress.
+domain, with Windows clients joining it as simulated employees. Kali will act as the attacker, and lab logs will be forwarded to Splunk so I can practice detecting the attacks I run. 
+Dashed elements are planned and in progress.
 
 ![Cyber Lab Topology](diagrams/Cyber-Lab-Topology.png)
 
