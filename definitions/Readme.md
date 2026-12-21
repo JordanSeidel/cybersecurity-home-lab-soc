@@ -17,7 +17,7 @@ everyone is on the same page about exactly which flaw they're discussing.
 
 **Limitation:** Not everything gets a CVE (misconfigurations never do), and NIST no
 longer analyzes every CVE, so some have no NVD score at all
-[[R-07]](../references/README.md#r-07-nist-nvd-operations-update)
+[[R-07]](../references/README.md#r-07-nist-nvd-operations-update).
 
 ### CVSS
 > As defined by NIST NVD, the Common Vulnerability Scoring System (CVSS) is a method
