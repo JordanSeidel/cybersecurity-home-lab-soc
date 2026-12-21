@@ -13,3 +13,8 @@
 |---|---|---|---|---|---|
 | [R&#8209;04](#r-04-nist-sp-800-53) | NIST SP 800-53 Rev. 5 | Standard | Catalog of security controls | Mapping findings to controls | [Link](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final) |
 | [R&#8209;05](#r-05-cis-controls-v8) | CIS Controls v8 | Standard | Prioritized list of security safeguards | Mapping findings to practical defenses | [Link](https://www.cisecurity.org/controls) |
+
+### Risk & Assessment Methodology
+| ID | Reference | Type | What it is | Used for in this lab | Source |
+|---|---|---|---|---|---|
+| [R&#8209;08](#r-08-nist-rmf) | NIST SP 800-37 Rev. 2 (RMF) | Standard | Step-by-step process for managing security risk | Planning and assessing the lab | [Link](https://csrc.nist.gov/pubs/sp/800/37/r2/final) |
