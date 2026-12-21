@@ -46,3 +46,33 @@ attacker, and logs from the lab are forwarded to Splunk so I can practice
 detecting the attacks I run. Dashed elements are planned and in progress.
 
 ![Cyber Lab Topology](diagrams/Cyber-Lab-Topology.png)
+
+## Build Journey
+
+### Phase 1: Research
+I knew I needed a way to build hands-on skills, so I researched what people do for
+home labs. I wanted to get hands-on with a switch, a firewall, and storage, and take
+control of my network instead of relying on my ISP's equipment. I also wanted to
+turn my old PC into a server for experiments.
+
+### Phase 2: Build
+I bought a 12U wall-mount rack, a managed switch, a Protectli firewall, an access
+point, and a NAS. I installed OPNsense on the firewall, then researched and built
+out VLANs to segment my network as I went. I installed the access point, finished
+the core setup, and turned my old PC into a Proxmox server with two VMs: Windows
+Server for Active Directory and Ubuntu for Splunk. *(The NAS is online and
+accessible, but not configured yet.)*
+
+### Phase 3: Document & Verify
+I documented the build: physical and logical topology, firewall policy, and the
+cyber lab. Verifying the documentation against my actual configs turned up my
+[first finding](findings/001-guest-firewall-rule.md).
+
+### What's Next
+- [ ] **Finish the Splunk build-out:** get firewall and lab logs flowing in and
+      searchable. It's been a while since I touched it, so this starts with
+      re-learning what I set up.
+- [ ] **Build out the full lab environment:** VLAN 70 (SOC), PC01, PC02, and Kali.
+- [ ] **Establish a continuous monitoring plan:** decide what to watch, how often to
+      review it, and how I'll know when something changes.
+- [ ] **Configure the NAS**
