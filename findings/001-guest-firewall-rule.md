@@ -5,7 +5,7 @@
 | **Date found** | Nov 4, 2026 |
 | **Severity** | Medium |
 | **CVSS 3.1** | 6.1 · `CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N` |
-| **CVSS 4.0 (CVSS-B)** | [score] · `CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N` |
+| **CVSS 4.0 (CVSS-B)** | 5.1 · `CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N` |
 | **Compensating control** | Access point guest isolation |
 | **Status** | ✅ Fixed and verified |
 
