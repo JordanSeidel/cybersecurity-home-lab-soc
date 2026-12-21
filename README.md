@@ -15,6 +15,11 @@ My time in intelligence taught me that it's not *if*, but *when*. You can only w
 - A contained cyber range for attack-and-detect practice (in progress)
 - Findings and fixes from assessing my own network
 
+## Explore the Repo
+- [Findings](findings/README.md): issues I found in my own network, how I rate them,
+  and how I fixed them
+- [Definitions](definitions/Readme.md): the terms I've had to learn, in plain English
+
 ## Physical Topology
 Internet traffic enters through a Spectrum modem to a Protectli appliance running
 OPNsense, which acts as both router and firewall. A managed Omada switch connects
