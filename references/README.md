@@ -18,3 +18,6 @@
 | ID | Reference | Type | What it is | Used for in this lab | Source |
 |---|---|---|---|---|---|
 | [R&#8209;08](#r-08-nist-rmf) | NIST SP 800-37 Rev. 2 (RMF) | Standard | Step-by-step process for managing security risk | Planning and assessing the lab | [Link](https://csrc.nist.gov/pubs/sp/800/37/r2/final) |
+
+### The Technicalities: Systems & Commands
+| [R&#8209;09](#r-09-microsoft-what-is-a-command-shell) | Microsoft Learn: What is a command shell? | Vendor Docs | Definitions of shells, terminals, and command-line tools | Command-line definitions | [Link](https://learn.microsoft.com/en-us/powershell/scripting/what-is-a-command-shell) |
