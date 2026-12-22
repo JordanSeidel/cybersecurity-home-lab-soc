@@ -2,6 +2,50 @@
 
 Look, there are a lot of terms. I've got to write them down for reference later.
 
+## Command Line
+
+### Command-Line Interface (CLI)
+A text-based way to interact with a computer: you type commands instead of clicking.
+The CLI experience is made up of a **terminal** (the window) and a **shell** (the
+program that interprets what you type).
+
+**My understanding:** The CLI is the umbrella term. The terminal is what you see;
+the shell is what does the work.
+
+#### Terminal
+> As defined by Microsoft, a terminal is an application that provides a text-based
+> window for hosting command shells. Some terminals are designed to work with a
+> specific shell, while others can host multiple shells.
+> [[R-09]](../references/README.md#r-09-microsoft-what-is-a-command-shell)
+
+**My understanding:** The terminal is just the window. It takes my typing, passes
+it to the shell, and displays the result. Example: Windows Terminal can host
+PowerShell, CMD, and Bash in separate tabs.
+
+#### Shell
+> As defined by Microsoft, a command shell is an interactive command-line interface
+> for managing a computer. A shell takes input from the keyboard, evaluates that
+> input, and executes the input as a shell command or forwards the input to the
+> operating system to be executed. Most shells can also read commands from a script
+> file, and can include programming features like variables, flow control, and
+> functions. [[R-09]](../references/README.md#r-09-microsoft-what-is-a-command-shell)
+
+**My understanding:** The shell is the translator between me and the operating
+system. It's also a programming language, which is what a script file is.
+
+- **PowerShell:** Microsoft's modern shell. Cross-platform, and works with
+  structured objects instead of plain text.
+- **Bash:** The most common shell on Linux. What I use on my Ubuntu Splunk VM.
+- **Windows Command Shell (cmd.exe):** The original Windows shell. Older and more
+  limited; PowerShell is its modern replacement.
+
+#### Command-Line Tool
+> As defined by Microsoft, a command-line tool is a standalone program that you run
+> from a command shell. [[R-09]](../references/README.md#r-09-microsoft-what-is-a-command-shell)
+
+**My understanding:** A tool like `nmap` or `ping` isn't a shell. It's a program
+the shell runs for me.
+
 ## Vulnerabilities
 
 ### CVE
