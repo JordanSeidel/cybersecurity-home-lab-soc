@@ -18,7 +18,7 @@ My time in intelligence taught me that it's not *if*, but *when*. You can only w
 ## Explore the Repo
 - [Findings](findings/README.md): issues I found in my own network, how I rate them,
   and how I fixed them
-- [Definitions](definitions/Readme.md): the terms I've had to learn, in plain English
+- [Definitions](definitions/README.md): the terms I've had to learn, in plain English
 
 ## Physical Topology
 Internet traffic enters through a Spectrum modem to a Protectli appliance running
