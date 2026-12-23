@@ -1,5 +1,7 @@
 ## Reference Index
 
+IDs are permanent and never reused, so gaps in the numbering are intentional.
+
 ### Vulnerability Scoring & Data
 | ID | Reference | Type | What it is | Used for in this lab | Source |
 |---|---|---|---|---|---|
