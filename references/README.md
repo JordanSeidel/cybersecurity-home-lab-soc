@@ -93,4 +93,21 @@ details.
 I use it to explain that limitation of CVEs and why I don't rely on any single
 source for severity.
 
-### R-08: NIST
+### R-08: NIST RMF
+**Source:** NIST, Special Publication 800-37 Rev. 2, Risk Management Framework for
+Information Systems and Organizations, https://csrc.nist.gov/pubs/sp/800/37/r2/final
+
+NIST's recommended process for identifying and managing security risk, in seven
+steps: Prepare, Categorize, Select, Implement, Assess, Authorize, and Monitor.
+You follow the steps to choose security controls for a system, put them in place,
+test that they work, and keep watching them over time.
+I adapt it as the plan for designing, assessing, and monitoring my lab.
+
+### R-09: Microsoft What Is a Command Shell
+**Source:** Microsoft Learn, "What is a command shell?",
+https://learn.microsoft.com/en-us/powershell/scripting/what-is-a-command-shell
+
+Microsoft's explanation of shells, terminals, and command-line tools, with
+examples like PowerShell, Bash, and the Windows Command Shell.
+You read it to understand how those pieces fit together and which does what.
+I use it to define command-line terms on my Definitions page.
