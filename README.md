@@ -32,7 +32,7 @@ the NAS and an unmanaged loft switch for my desktop.
 The network is split into seven VLANs by trust level, from Management and Trusted
 down to IoT and Guest. Every zone uses OPNsense as its gateway, so all traffic
 between zones is forced through the firewall. The SOC (VLAN 70, planned) will be separated from
-the CyberLab range (VLAN 60) so a compromise in the lab can't reach the logs.
+the CyberLab range (VLAN 60) so a compromised lab machine can only send logs to the log receiver, not log in to or administer Splunk. 
 
 ![Logical Topology](diagrams/Logical-Topology.png)
 
